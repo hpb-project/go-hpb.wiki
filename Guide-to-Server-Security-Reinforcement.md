@@ -1,0 +1,3 @@
+In order to improve the security level of its node servers, HPB has decided to adopt the server security strengthening schemes of security audit companies , which apply to HPB node servers running Linux. This guide is intended to guide node server users to check and configure the security compliance of their servers.
+
+Please follow [this guide](https://github.com/hpb-project/wiki/wiki/Guide-to-Server-Security-Reinforcement).
