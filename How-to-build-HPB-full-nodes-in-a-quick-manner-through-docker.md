@@ -1,0 +1,1 @@
+Here is Guide for [How to build HPB full nodes in a quick manner through docker](https://github.com/hpb-project/wiki/wiki/How-to-build-HPB-full-nodes-in-a-quick-manner-through-docker), please follow this method to guild your docker node.
